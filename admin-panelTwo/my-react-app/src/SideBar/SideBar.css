@@ -1,0 +1,35 @@
+.sidebar {
+  width: 200px;
+  background-color: #333;
+  color: #fff;
+  padding: 20px;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.sidebar li .icon {
+  margin-right: 10px;
+}
+
+.sidebar li span {
+  font-size: 18px;
+}
+
+.sidebar-link {
+  text-decoration: none; /* Remove underline */
+  color: #fff; /* White color for text */
+}
+
+.sidebar-link:hover {
+  color: #ccc; /* Optional: Change color on hover */
+}

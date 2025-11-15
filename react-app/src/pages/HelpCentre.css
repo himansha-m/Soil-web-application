@@ -1,0 +1,72 @@
+
+.Help_Centre_Header{
+    background-color: #ce2d2d;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+
+.Help_Centre_Container{
+    padding: 50px;
+    text-align: center;
+}
+
+
+.Help_Section {
+    width: calc(33.33% - 20px);
+    margin-bottom: 40px;
+}
+
+.Help_Centre_Header h2 {
+    margin: 0;
+    color: #333;
+}
+
+
+
+.Help_Centre_Content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+.Help_Section_Box {
+    display: flex;
+
+    flex-direction: column;
+
+    border: 1px solid #ccc;
+
+    border-radius: 10px;
+
+    align-items: center;
+
+    justify-content: center;
+
+
+    width: 100%;
+
+    height: 200px;
+
+    background-color: #ffffff; 
+   
+    transition: box-shadow 0.3s ease;
+}
+
+.Help_Section_Box:hover {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.Help_Section_Box img {
+    width: 80px; 
+    margin-bottom: 10px;
+}
+
+
+
+.Help_Section_Box p {
+    text-align: center;
+    color: #333; 
+}

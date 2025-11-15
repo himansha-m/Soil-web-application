@@ -1,0 +1,125 @@
+.article{
+    margin: 0;
+    padding: 0;
+    margin-left: 300px;
+}
+article{
+    width: 60%;
+    margin: auto;
+}
+.cart_box img{
+    width: 50px;
+    height: 50px;
+}
+.cart_img{
+    display: flex;
+    width: 400px;
+}
+.cart_img p {
+    font-weight: bold;
+    margin-left: 10px;
+}
+.cart_box{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    border-bottom: 2px solid skyblue;
+    padding-bottom: 5px;
+}
+.cart_box div:nth-child(2) button{
+    padding: 5px 10px;
+    font-weight: bold;
+    margin-right: 5px;
+}
+.cart_box div:nth-child(3) button{
+    padding: 5px 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border:none;
+    outline: none;
+    color: rgb(255, 255, 255);
+    background-color: red;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.cart_box div:nth-child(3) button:hover{
+    background-color: darkseagreen;
+}
+.cart_box div:nth-child(3) span{
+    background-color: lightgreen;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+.total{
+    display: flex;
+    justify-content: space-between;
+} 
+.total span:nth-child(1){
+    font-size: 2rem;
+    color: skyblue;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.total span:nth-child(2){
+    font-size: 2rem;
+    color: rgb(211, 8, 8);
+    font-weight: bold;
+}
+
+.SaveButton, .PayButton {
+    scale: 1.34;
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    /* position: absolute; */
+    bottom: 30%; 
+    margin-left: 25px;
+}
+
+.SaveButton {
+    right: 480px; 
+    margin-left: 915px;
+    margin-top: 20px;
+}
+
+.PayButton {
+    right: 400px; 
+    background-color: red;
+}
+
+.ItemsSaved{
+    height: 40px;
+    width: 250px;
+    position: absolute;
+    right: 0;
+    top: 10%;
+    background-color: red;
+    font-size: 1.1rem;
+    color: rgb(255, 255, 255);
+    padding: 5px;
+    border-radius: 5px;
+}
+
+#LoginCartImg {
+    position: relative;
+    transform: translate(-50%, -50%) scale(0.9);
+    max-width: 100%;
+    max-height: 100%;
+    margin-top: 100px;
+    padding-top: 900px;
+    padding-left: 950px;
+}
+#LoginCartImg {
+    width: 400px; 
+    height: auto; 
+    display: block;
+    margin: 0 auto; 
+  }
+  
+
+

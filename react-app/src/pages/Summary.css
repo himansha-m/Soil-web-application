@@ -1,0 +1,116 @@
+.SummaryContainer {
+  width: 40%;
+  margin: 0 auto;
+}
+
+.PurchaseSummary {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.PurchaseSummary h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.CustomerName {
+  font-weight: bold;
+}
+
+.InnerdetailContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.BoxC {
+  width: 30%;
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+#SummaryImage {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.SummaryTitle {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.SummaryItemPrice {
+  font-size: 16px;
+  color: #333;
+  margin-top: 5px;
+}
+
+.SummaryAmount,
+.SummaryPrice {
+  display: flex;
+  justify-content: space-between;
+}
+
+.PriceSummary {
+  margin-top: 20px;
+  border-top: 2px solid #000;
+  padding-top: 10px;
+}
+
+.PricePriceSummary {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.SummaryTitle,
+.SummaryAmount,
+.SummaryItemPrice {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5px;
+  font-size: medium;
+}
+
+.SummaryTitle h3,
+.SummaryAmount h3,
+.SummaryItemPrice h3 {
+  margin: 0;
+  margin-right: 10px;
+}
+
+.DoneButton {
+  display: block;
+  margin: 20px auto 0;
+  height: 60px;
+  width: 100px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: darkblue; /* Green */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.DoneButton:hover {
+  background-color: #45a049;
+}
+
+/* Add loading circle styles */
+.LoadingCircle {
+  border: 16px solid #f3f3f3;
+  border-top: 16px solid #3498db;
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  animation: spin 2s linear infinite;
+  margin: 100px auto; /* Center the circle */
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

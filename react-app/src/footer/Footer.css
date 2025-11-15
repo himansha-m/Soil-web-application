@@ -1,0 +1,48 @@
+/* Style for the footer */
+.footer-list {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+/* Style for main categories */
+.footer-category {
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Style for subcategories */
+.sub-list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.sub-list li {
+    margin-top: 5px;
+}
+
+/* Style for logos */
+.follow-us-icons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.follow-us-icons img {
+    width: 30px;
+    height: 30px;
+}
+
+/* Hover effect for logos */
+.follow-us-icons img:hover {
+    opacity: 0.8;
+}
+footer {
+    position: relative;
+    /* top: 2150px; */
+    bottom: 0;
+    width: 100%;
+}
+

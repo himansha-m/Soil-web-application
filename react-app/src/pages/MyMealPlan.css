@@ -1,0 +1,136 @@
+/* MyMealPlan.css */
+
+/* MyMealPlan.css */
+
+/* Loading animation */
+@keyframes loadingAnimation {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  
+  .loading-spinner {
+    border: 8px solid #f3f3f3; /* Light gray */
+    border-top: 8px solid #3498db; /* Blue */
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: loadingAnimation 2s linear infinite;
+  }
+  .loading-spinner{
+    margin-left: 800px;
+    margin-top: 300px;
+    margin-bottom: 250px;
+    scale: 3;
+  }
+
+  /* Loading text animation */
+@keyframes textAnimation {
+    0% {
+      opacity: 0.5;
+    }
+    50% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0.5;
+    }
+  }
+  
+  .loading-text {
+    font-size: 20px;
+    text-align: center;
+    animation: textAnimation 2s linear infinite;
+  }
+  .loading-text{
+    margin-left: -30px;
+    margin-top: -100px;
+    margin-bottom: 250px;
+    scale: 2;
+  }
+  
+  /* Container styles */
+  .MealPlanContainer {
+    padding: 20px;
+    background-color: #f0f0f0;
+  }
+  
+  .ThreeMealsContainer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+  
+  /* Meal container styles */
+  .MealContainer {
+    flex: 1;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+  }
+  
+  /* Meal title styles */
+  .MealTitle {
+    font-size: 24px;
+    color: #333;
+  }
+  
+  /* Meal content styles */
+  .MealContent {
+    font-size: 16px;
+    color: #666;
+  }
+  
+  /* Beautiful and attractive header */
+  h1 {
+    font-size: 36px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  
+/* Container styles */
+.MealPlanContainer {
+    padding: 20px;
+    background-color: #f0f0f0;
+  }
+  
+  .ThreeMealsContainer {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  /* Meal container styles */
+  .MealContainer {
+    flex: 1;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+    background-color: #ffcc99; /* Light orange */
+  }
+  
+  /* Meal title styles */
+  .MealTitle {
+    font-size: 24px;
+    color: #333;
+  }
+  
+  /* Meal content styles */
+  .MealContent {
+    font-size: 16px;
+    color: #666;
+  }
+  
+  /* Beautiful and attractive header */
+  h1 {
+    font-size: 36px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  

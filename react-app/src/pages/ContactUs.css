@@ -1,0 +1,125 @@
+
+.contact-background {
+    background-color: #f9f9f9; 
+    padding: 50px;
+}
+
+
+.Contact_Content {
+    flex: 1;
+    background-color: #ffffff; 
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.Contact_Us {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.Contact_Content p {
+    margin-bottom: 10px;
+    color: #666666;
+   
+}
+
+
+.Contact_Content h2 {
+    margin-bottom: 20px;
+    color: #333333;
+   
+}
+
+.Contact {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.Contact_Icon_Details {
+    margin: 0 20px;
+    transition: transform 0.3s ease;
+}
+
+.Contact_Icon_Details:hover {
+    transform: translateY(-5px);
+}
+
+
+.Icons:hover {
+    transform: scale(1.1);
+}
+
+
+
+
+.Icons {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+
+
+.Contact_Form {
+    margin-top: 20px;
+
+    display: flex;
+
+
+
+    flex-direction: column;
+
+    align-items: center;
+}
+
+.Contact_Form input,
+.Contact_Form textarea {
+    width: 50%;
+
+    border: 1px solid #cfc6c6; 
+
+    border-radius: 8px;
+
+    padding: 10px;
+
+
+    background-color: #faf4f4; 
+
+
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+.Contact_Form textarea {
+    height: 100px;
+}
+
+.Contact_Form button:hover {
+    background-color: #0257b3; 
+}
+
+.Contact_Form button {
+    padding: 12px 20px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background-color: #007bff;
+
+    color: #ffffff;
+
+    transition: background-color 0.2s ease;
+    
+    cursor: pointer;
+
+}
+
+

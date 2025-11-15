@@ -1,0 +1,64 @@
+.navBar{
+    background-color: rgba(245, 228, 138, 0.4); 
+    display: flex;
+    justify-content: space-around;
+    height: 110px;
+    margin-top: 30px;
+    font-weight: 500;
+    color: black;
+  }
+  
+  nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+  }
+  
+  nav ul li {
+    margin-right: 20px; 
+  }
+  
+  nav ul li:last-child {
+    margin-right: 0; 
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+  }
+  
+  nav ul li a .FruitsDiv,
+  nav ul li a .vegetablesDiv,
+  nav ul li a .OrganicDrinks,
+  nav ul li a .DairyDiv,
+  nav ul li a .MealPalnDiv {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-right: 200px;
+  }
+  
+  nav ul li a .FruitsDiv img,
+  nav ul li a .vegetablesDiv img,
+  nav ul li a .OrganicDrinks img,
+  nav ul li a .DairyDiv img,
+  nav ul li a .MealPalnDiv img {
+    width: 75px; 
+  }
+  
+  nav ul li a .FruitsDiv,
+  nav ul li a .vegetablesDiv,
+  nav ul li a .OrganicDrinks,
+  nav ul li a .DairyDiv,
+  nav ul li a .MealPalnDiv {
+    padding: 10px;
+    border-radius: 10px;
+    justify-content: left;
+  }
+  
+  nav ul li a .MealPalnDiv{
+    margin-right: -40px;
+  }
+  
+  

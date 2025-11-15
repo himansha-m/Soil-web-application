@@ -1,0 +1,195 @@
+.Product-details {
+  max-width: 800px;
+  margin: 0 auto;
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ProductImg {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.ProductImg img {
+  max-width: 300px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.ProductDesTop h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+.ProductDes p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #666;
+}
+
+.ProductHead h2 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  margin-top: 30px;
+}
+
+.ProductPrice p {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.AddToCartBtn button {
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.AddToCartBtn button:hover {
+  background-color: #0056b3;
+}
+
+.ReviewSection {
+  width: 100%;
+  margin-top: 30px;
+  text-align: left;
+}
+
+.ReviewSection h3 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+}
+
+.ReviewSection .form-group {
+  margin-bottom: 15px;
+}
+
+.ReviewSection .form-group label {
+  display: block;
+  font-size: 16px;
+  color: #333;
+}
+
+.ReviewSection .form-group input,
+.ReviewSection .form-group select,
+.ReviewSection .form-group textarea {
+  width: 95%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.ReviewSection .submit-button {
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.ReviewSection .submit-button:hover {
+  background-color: #218838;
+}
+
+.ReviewsDisplay {
+  width: 100%;
+  margin-top: 30px;
+}
+
+.ReviewsDisplay h3 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+}
+
+.ReviewsDisplay .review {
+  position: relative;
+  padding: 15px;
+  margin-bottom: 15px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.ReviewsDisplay .review h4 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.ReviewsDisplay .review p {
+  margin: 5px 0;
+  font-size: 16px;
+  color: #666;
+}
+
+.ReviewsDisplay .review .review-actions {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.update-button,
+.delete-button {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.follow-button{
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #0709b1;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.update-button:hover,
+.delete-button:hover {
+  background-color: #218838;
+}
+.submit-button{
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}

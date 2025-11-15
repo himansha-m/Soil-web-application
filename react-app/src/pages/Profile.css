@@ -1,0 +1,77 @@
+ .Container {
+    max-width: 400px; 
+    margin: 50px auto; 
+    
+  }
+  
+  h1 {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  
+  .Background {
+    background-color: rgba(255, 0, 0, 0.446);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+  }
+  
+  .NameName,
+  .JoinedDate,
+  .Email,
+  .LastName {
+    width: calc(100% - 40px); /* Adjusted width */
+     margin-bottom: 10px;
+  }
+
+ 
+  
+   .NameState,
+  .JDState,
+  .EmailState,
+  .PasswordState,
+  .LastNameState {
+    background-color: white;
+    border-radius: 5px;
+    padding: 5px;
+    margin-bottom: 10px;
+  }
+  
+  .Buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+  }
+  
+  .LogOut,
+  .Edit,
+  .Delete {
+    margin: 0 5px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px; 
+    height: 40px; 
+    color: #fff;
+    font-size: 16px; 
+    font-weight: 700;
+    cursor: pointer;
+  }
+  
+  .LogOut {
+    background: red;
+    border-radius: 20px;
+  }
+  
+  .Edit {
+    background: rgb(45, 27, 186);
+    border-radius: 20px;
+  }
+  
+  .Delete {
+    background: rgb(118, 118, 118);
+    border-radius: 20px;
+  }
+   

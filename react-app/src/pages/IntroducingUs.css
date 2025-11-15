@@ -1,0 +1,121 @@
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9; /* Light gray background */
+    color: #333; /* Dark text color */
+}
+
+.IntroducingUs {
+    padding: 50px;
+    text-align: center;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9; 
+    color: #333; 
+}
+
+
+.Who_Are_We {
+    background-color: #e30013;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+
+
+.Who_Are_We_Info {
+    margin-bottom: 50px;
+}
+
+.Who_Are_We_Info h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.Who_Are_We h2 {
+    margin: 0;
+    color: #fff; 
+    font-size: 36px; 
+}
+
+.Who_Are_We_Info p {
+    font-size: 18px; 
+    line-height: 1.6;
+}
+
+
+.square {
+    background-color: #fff; 
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease; 
+}
+
+.Our_Square, .Our_Partners, .sustainability {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-gap: 20px; 
+    justify-items: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+
+.square:hover {
+    transform: translateY(-5px);
+}
+
+
+.square img {
+    max-width: 100%; 
+    height: auto; 
+    border-radius: 10px; 
+    object-fit: cover; 
+}
+
+
+
+.square h3 {
+    margin: 20px 0;
+    color: #444;
+    font-size: 20px; 
+}
+
+
+
+.square::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.2); 
+    opacity: 0; 
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+    transition: opacity 0.3s ease; 
+}
+
+
+
+.Our_Partners h2 {
+    margin-bottom: 30px;
+}
+
+
+
+.square:hover {
+    cursor: pointer; 
+}
+
+
+
+.square:hover::after {
+    opacity: 1; 
+}
+
+

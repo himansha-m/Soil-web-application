@@ -1,0 +1,121 @@
+/* Container that wraps the image and caption */
+.overlay-container {
+    position: relative;
+    width: 200px;
+    margin: 20px;
+}
+
+/* Ensure all images inside overlay containers are of the same size */
+.overlay-container img {
+    width: 200px; /* Set the width to the desired size */
+    height: 200px; /* Set the height to the desired size */
+    object-fit: cover; /* Ensure the image covers the area without distortion */
+    border-radius: 25px;
+}
+
+/* Style for the overlay caption */
+.overlay-caption {
+    display: none; /* Initially hidden */
+    position: absolute; /* Positioned absolutely relative to the container */
+    top: 0; /* Position at the top of the image */
+    width: 90%; /* Full width of the container */
+    text-align: center; /* Center the caption text */
+    background-color: rgba(0, 0, 0, 0.561); /* Semi-transparent dark background */
+    color: white; /* White text color */
+    margin-top: 60px;
+    padding: 10px;
+    border-radius: 10px 10px 10px 10px; /* Rounded corners */
+}
+
+/* Hover effect: Show the caption and darken the image when hovering over the container */
+.overlay-container:hover img {
+    opacity: 0.8;
+}
+
+.overlay-container:hover .overlay-caption {
+    display: block; /* Show the caption */
+}
+
+#tempPic {
+    width: 1500px;
+    height: 500px;
+    margin-top: 60px;
+    margin-left: 100px;
+    /* border-radius: 15px; */
+}
+
+.tempBoxOne {
+    margin-top: 45px;
+    margin-left: 160px;
+}
+
+#tempBox {
+    border-radius: 25px;
+    height: 200px;
+    width: 200px;
+    scale: 1.1;
+}
+
+.tempBoxTwo {
+    margin-left: 760px;
+    margin-top: -210px;
+}
+
+#tempBoxTwoId {
+    border-radius: 25px;
+    height: 200px;
+    scale: 1.1;
+}
+
+.tempBoxThree {
+    margin-left: 1280px;
+    margin-top: -219px; 
+}
+
+#tempBoxThreeId {
+    border-radius: 25px;
+    height: 200px;
+    scale: 1.1;
+    margin-top: 20px;
+}
+
+/* Flexbox container for aligning items in a row */
+.container-row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* New styles for small containers */
+.testimonial-container,
+.blog-container {
+    margin: 20px;
+    text-align: center;
+    width: 200px;
+    height: 200px;
+    border-radius: 25px;
+    background-color: #f7f7f7;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-container:hover,
+.blog-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.small-container-content {
+    padding: 20px;
+}
+
+.small-container-content h3 {
+    font-size: 1.2rem;
+    color: #2a9d8f;
+}
+
+.small-container-content p {
+    font-size: 0.9rem;
+    color: #666;
+}

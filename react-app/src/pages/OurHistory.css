@@ -1,0 +1,57 @@
+OurHistory.css
+
+
+.history-content {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+.history-container {
+    padding: 50px;
+  }
+  
+  
+  .history-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    margin-bottom: 50px;
+  }
+
+
+  
+  
+  .history-section h3 {
+    color: #e30013;
+    margin-bottom: 10px; 
+  }
+
+
+
+  .history-heading {
+    background-color: #e30013;
+    color: #fff; 
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+  }
+
+
+  
+  
+  .history-image {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); 
+  }
+  
+
+  .history-section p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: center; 
+  }
+  
+
+  

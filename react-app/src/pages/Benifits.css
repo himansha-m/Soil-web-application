@@ -1,0 +1,178 @@
+/* .benefits-container {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .benefits-heading {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .benefits-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .benefit-item {
+    width: 250px;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #f7f7f7;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .benefit-item:hover {
+    transform: translateY(-5px);
+  }
+  
+  .icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+   */
+   .benefits-container {
+    text-align: center;
+    padding: 20px;
+    animation: fadeIn 2s ease-in;
+  }
+  
+  .benefits-heading {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #2a9d8f;
+    animation: slideIn 1s ease-out;
+  }
+  
+  .benefits-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .benefit-item {
+    width: 250px;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #f7f7f7;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .benefit-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #2a9d8f;
+    transition: color 0.3s ease;
+  }
+  
+  .benefit-item:hover .icon {
+    color: #e76f51;
+  }
+  
+  .additional-content {
+    margin-top: 30px;
+  }
+  
+  .section-heading {
+    font-size: 2rem;
+    color: #2a9d8f;
+    margin-bottom: 15px;
+  }
+  
+  .faq-list {
+    text-align: left;
+    margin: 0 auto;
+    max-width: 600px;
+  }
+  
+  .faq-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  
+  .faq-icon {
+    font-size: 1.5rem;
+    margin-right: 10px;
+    color: #2a9d8f;
+  }
+  
+  .learn-more-btn {
+    background-color: #2a9d8f;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .learn-more-btn:hover {
+    background-color: #e76f51;
+    transform: translateY(-3px);
+  }
+  
+  .image-container {
+    margin-top: 30px;
+  }
+  
+  .benefit-image {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .benefit-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .footer {
+    margin-top: 40px;
+    padding: 20px 0;
+    background-color: #f1f1f1;
+    border-top: 1px solid #ddd;
+    color: #666;
+  }
+  
+  .footer a {
+    color: #2a9d8f;
+    text-decoration: none;
+  }
+  
+  .footer a:hover {
+    text-decoration: underline;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes slideIn {
+    from {
+      transform: translateY(-20px);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+  

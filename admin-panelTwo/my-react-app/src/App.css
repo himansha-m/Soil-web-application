@@ -1,0 +1,22 @@
+.App {
+  display: flex;
+  flex-direction: row; /* Change to row to position Sidebar on the left */
+  height: 100vh;
+}
+
+.Sidebar {
+  width: 250px; /* Fixed width for the sidebar */
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background-color: #333; /* Example background color */
+  color: #fff;
+  padding: 10px;
+}
+
+.main-container {
+  margin-left: px; /* Adjust margin to accommodate the sidebar */
+  flex: 1;
+  overflow-y: auto; /* Allow scrolling if content overflows */
+}

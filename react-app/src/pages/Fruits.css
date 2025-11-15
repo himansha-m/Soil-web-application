@@ -1,0 +1,72 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 100px;
+}
+
+.box {
+    width: 250px; /* Fixed width value */
+    margin-bottom: 20px;
+    position: relative;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column; /* Make container flex column */
+}
+
+.box img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+}
+
+.Name, .Price {
+    margin-top: -10px;
+    text-align: center;
+}
+
+.Name {
+    font-weight: 800;
+    font-size: 1.5em; 
+}
+
+.buttons {
+    margin-top: auto; 
+    display: flex;
+    justify-content: space-between;
+}
+
+.button {
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+#AddtoCartButton1{
+    background-color: red;
+}
+
+.offer-strip {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-top: 90px solid rgb(255, 221, 0); 
+    border-right: 90px solid transparent;
+}
+
+.offer-text {
+    position: absolute;
+    font-size: 20px;
+    top: -75px;
+    left: 5px;
+    color: rgb(187, 11, 11);
+    font-weight: 900;
+    transform: rotate(-49deg);
+}
